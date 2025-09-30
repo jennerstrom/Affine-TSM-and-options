@@ -1,0 +1,164 @@
+# -------------------------
+# VS Code
+# -------------------------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+.vscode-server/
+
+# VS Code local history (if enabled)
+.history/
+
+# -------------------------
+# OS-specific cruft
+# -------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+# Linux
+.directory
+
+# Editor swap/backup files
+*~
+*.swp
+*.swo
+
+# -------------------------
+# Python / Dash
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+conda-env/
+
+# Packaging / build artifacts
+build/
+dist/
+wheels/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+.tox/
+.nox/
+.hypothesis/
+
+# Type checkers / linters
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+.env.*
+*.env
+*.pem
+*.key
+
+# Optional Node assets (if you use Dash + npm for frontend bits)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# -------------------------
+# C/C++ build artifacts
+# -------------------------
+# Objects, libs, binaries
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.out
+*.app
+*.exp
+*.pdb
+*.ilk
+*.stackdump
+
+# Precompiled headers / intermediates
+*.gch
+*.pch
+*.i
+*.ii
+*.s
+
+# Dependency / debug / profiling
+*.d
+*.gcda
+*.gcno
+*.gcov
+*.prof
+*.profraw
+*.profdata
+
+# Common build dirs
+/bin/
+.lib/
+/lib/
+/obj/
+build-*/
+out/
+Debug/
+Release/
+x64/
+x86/
+
+# -------------------------
+# CMake (prefer out-of-source builds)
+# -------------------------
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake-build-*/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+
+# Keep your source-side CMake files
+!CMakeLists.txt
+!cmake/*.cmake
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+logs/
+log/
